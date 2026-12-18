@@ -1,0 +1,12 @@
+file=open("Student.txt","w")
+file.write("student name:Sanjana \n")
+file.write("student Age:19 \n")
+file.write("student Marks:56 \n")
+file.close()
+file=open("student.txt","r")
+print("Stusent Details")
+print("------------")
+data=file.read()
+print(data)
+file.close()
+
